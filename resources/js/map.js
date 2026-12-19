@@ -1,6 +1,6 @@
-/* eslint no-unused-vars: ["error", { "varsIgnorePattern": "Map" }] */
+/* eslint no-unused-vars: ["error", { "varsIgnorePattern": "ChurchMap" }] */
 /* global L, fetch */
-window.Map = function (translations) {
+window.ChurchMap = function (translations) {
   this.translations = translations;
   this.load = function (mapId, baseUrl, dataPath, language) {
     const t = this.translations;

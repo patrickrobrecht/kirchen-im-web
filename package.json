@@ -1,19 +1,20 @@
 {
     "private": true,
+    "type": "module",
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@fortawesome/fontawesome-free": "^7.2.0",
-        "bootstrap": "^5.3.8",
-        "eslint": "^10.4.0",
-        "highcharts": "^12.6.0",
+        "@fortawesome/fontawesome-free": "^7.3.1",
+        "bootstrap": "^5.3.9",
+        "eslint": "^10.17.0",
+        "highcharts": "^13.1.1",
         "leaflet": "^1.9.4",
-        "leaflet.markercluster": "^1.5.3",
-        "sass": "^1.100.0",
-        "stylelint": "^17.12.0",
-        "stylelint-config-standard-scss": "^17.0.0",
-        "tablesort": "^5.7.1",
-        "vite": "^8.0.14",
-        "vite-plugin-static-copy": "^4.1.0"
+        "leaflet.markercluster": "^2.0.0",
+        "sass": "^1.109.0",
+        "stylelint": "^18.2.0",
+        "stylelint-config-standard-scss": "^18.0.0",
+        "tablesort": "^5.8.0",
+        "vite": "^8.4.4",
+        "vite-plugin-static-copy": "^4.1.1"
     },
     "scripts": {
         "postinstall": "npm run build",
@@ -24,6 +25,9 @@
         "csfix": "npm run csfixCSS && npm run csfixJS",
         "csfixCSS": "stylelint resources/css/*.scss --fix",
         "csfixJS": "eslint resources/js/*.js vite.config.js --fix"
+    },
+    "allowScripts": {
+        "@parcel/watcher@2.6.0": false
     },
     "stylelint": {
         "extends": [
