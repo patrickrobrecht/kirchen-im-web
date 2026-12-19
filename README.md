@@ -1,7 +1,5 @@
 ﻿![Screenshot](public/images/screenshot.png)
 
-[README in Deutsch](./LIESMICH.md)
-
 # [kirchen-im-web.de](https://kirchen-im-web.de/en/) - Directory of Churchy Websites and Social Network Pages 
 
 We want to show that many parishes, regional churches and dioceses
@@ -96,9 +94,9 @@ Returns the follower history for the social networks of the church in csv or JSO
 
 ### Requirements
 * [Apache](https://httpd.apache.org/) 2.4+
-* [PHP](https://secure.php.net/) 8.5
+* [PHP](https://secure.php.net/) 8.6
 * [MySQL](https://dev.mysql.com/downloads/) database
-* [npm](https://www.npmjs.com/) 11+
+* [npm](https://www.npmjs.com/) 12+
 * [Composer](https://getcomposer.org/) 2+
 
 ### Setup
