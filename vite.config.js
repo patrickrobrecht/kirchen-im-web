@@ -9,7 +9,7 @@ const filesFromLibraries = {
     'node_modules/bootstrap/dist/js/bootstrap.min.js': 'bootstrap',
     'node_modules/highcharts/highcharts.js': 'highcharts',
     'node_modules/leaflet/dist/leaflet.js' : 'leaflet',
-    'node_modules/leaflet.markercluster/dist/leaflet.markercluster.js': 'leaflet.markercluster',
+    'node_modules/leaflet.markercluster/dist/leaflet.markercluster-global.js': 'leaflet.markercluster',
     'node_modules/tablesort/dist/tablesort.min.js': 'tablesort',
 };
 
@@ -50,8 +50,8 @@ export default defineConfig({
         emptyOutDir: true,
         rollupOptions: {
             input: {
-                style: resolve(__dirname, 'resources/css/style.scss'),
-                leafletBundle: resolve(__dirname, 'resources/css/leaflet-bundle.scss'),
+                style: resolve(import.meta.dirname, 'resources/css/style.scss'),
+                leafletBundle: resolve(import.meta.dirname, 'resources/css/leaflet-bundle.scss'),
                 ...fs.readdirSync('resources/js', {withFileTypes: true})
                     .filter(f => !f.isDirectory())
                     .map(f => f.name)
@@ -98,7 +98,7 @@ export default defineConfig({
         {
             name: 'add-copied-files-to-manifest',
             closeBundle() {
-                const manifestPath = path.resolve(__dirname, 'public/assets/.vite/manifest.json');
+                const manifestPath = path.resolve(import.meta.dirname, 'public/assets/.vite/manifest.json');
                 let manifest = {
                     ...JSON.parse(fs.readFileSync(manifestPath, 'utf-8')),
                     ...filesFromLibrariesForManifest
